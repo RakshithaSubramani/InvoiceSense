@@ -1,0 +1,8 @@
+path: C:\Users\S Rakshita\Documents\PROJECTS\IITGHACK\submission\models\training_data
+train: train/images
+val: val/images
+test: test/images
+nc: 2
+names:
+  0: signature
+  1: stamp
